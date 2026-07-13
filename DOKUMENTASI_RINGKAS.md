@@ -14,3 +14,7 @@
 * **[`CodeBab4/NaiveBayes.py`](file:///.../rekomendasi_kafe/CodeBab4/NaiveBayes.py)**: Proses latih-uji algoritma Multinomial Naive Bayes (Binary Relevance) dan menghitung nilai evaluasi model.
 * **[`CodeBab4/RankingCafe.py`](file:///.../rekomendasi_kafe/CodeBab4/RankingCafe.py)**: Melakukan perangkingan kafe berdasarkan persentase ulasan positif per aspek.
 * **[`CodeBab4/preprocessing.py`](file:///.../rekomendasi_kafe/CodeBab4/preprocessing.py) & [`CodeBab4/TFIDF.py`](file:///.../rekomendasi_kafe/CodeBab4/TFIDF.py)**: Preprocessing teks ulasan (cleaning, stopword, stemming) dan pembobotan nilai fitur kata (TF-IDF).
+
+## 4. Panduan Publikasi / Akses Online
+* **[`PANDUAN_NGROK.md`](file:///d:/Yongki/Joki/Yiyi/Final/Rekomendasi_Kafe/PANDUAN_NGROK.md)**: Panduan konfigurasi dan cara menjalankan tunnel ngrok agar localhost port `3000` dapat diakses dari mana saja.
+
